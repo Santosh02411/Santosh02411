@@ -108,6 +108,7 @@
 <img src="assets/cta.svg" width="100%" alt="Let's build something together - open to AI/ML, GenAI and full-stack roles"/>
 <br/>
 <a href="https://www.linkedin.com/in/santosh-madannavar-3ba5a7261/"><img src="https://img.shields.io/badge/LinkedIn-Santosh%20Madannavar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://santoshmadannavar.cv/"><img src="https://img.shields.io/badge/Portfolio-santoshmadannavar.cv-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://github.com/Santosh02411"><img src="https://img.shields.io/badge/GitHub-Santosh02411-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="mailto:santoshmadannavar@gmail.com"><img src="https://img.shields.io/badge/Email-santoshmadannavar%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </div>
