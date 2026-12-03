@@ -96,7 +96,7 @@
 <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Santosh02411&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9"/>
 <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Santosh02411&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9"/>
 <br/>
-<img src="https://streak-stats.demolab.com/?user=Santosh02411&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=f472b6&currStreakLabel=a78bfa&v=3" />
+<img src="https://streak-stats.demolab.com/?user=Santosh02411&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=f472b6&currStreakLabel=a78bfa&v=5" />
 <br/><br/>
 <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Santosh02411&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" />
 </div>
